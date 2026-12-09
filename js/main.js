@@ -3,6 +3,7 @@
  * 功能：中英文切换（默认英文） / 深浅色主题切换（默认亮色） / 侧栏菜单滚动高亮 / 手机号一键复制
  * 规范：ES6+，无外部依赖，全部中文注释
  * 更新：20261127 新增中英文切换（默认英文，按钮位于侧栏顶部）
+ * 20261209 20:40:43 教育经历精简：中英文同步删除三峡电力职业学院（edu2 三项文案）+ 中南财经政法大学时间段（原在 index.html <time> 中，已移除）
  */
 
 // ==================== 中英文文案表 ====================
@@ -178,9 +179,6 @@ const I18N = {
     edu1School: 'Zhongnan University of Economics and Law',
     edu1Major: '· Finance',
     edu1Degree: '· Bachelor\'s',
-    edu2School: 'Three Gorges Electric Power Vocational College',
-    edu2Major: '· CNC Technology',
-    edu2Degree: '· Associate',
     // 页脚
     footerText: '© 2026 Yang Li · Personal Online Resume · Pure static build hosted on GitHub Pages · Open to opportunities in AI / GIS visualization / big data'
   },
@@ -353,9 +351,6 @@ const I18N = {
     edu1School: '中南财经政法大学',
     edu1Major: '· 金融学',
     edu1Degree: '· 本科',
-    edu2School: '三峡电力职业学院',
-    edu2Major: '· 数控技术',
-    edu2Degree: '· 大专',
     // 页脚
     footerText: '© 2026 李洋 · 个人线上简历 · 纯静态构建，托管于 GitHub Pages · 欢迎交流 AI / GIS 可视化 / 大数据相关机会'
   }
